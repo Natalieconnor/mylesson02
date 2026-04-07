@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Practice file for learning CSS selectors and modern HTML structure."
+    />
+    <title>Selector Basics</title>
+
+    <!-- Google Font -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap"
+    />
+
+    <!-- CSS -->
+    <style>
+      /* Hyperlink - descendant selector */
+      article a {
+        color: green;
+      }
+
+      /* Modern selector for headings */
+      :is(h1, h2, h3) {
+        font-family: 'Varela Round', sans-serif;
+      }
+
+      /* Make all h3 italic */
+      h3 {
+        font-style: italic;
+      }
+
+      /* Custom style for Not Me! */
+      .not-me {
+        color: blue;
+        font-weight: bold;
+        font-size: 22px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>CSS: The Missing Manual</h1>
+    </header>
+
+    <article>
+      <h2>The Amazing World of CSS</h2>
+      <p>
+        <strong>
+          <a href="https://developer.mozilla.org/en-US/docs/Glossary/CSS">CSS</a>
+        </strong>
+        (Cascading Style Sheets) allows you to create great-looking web pages.
+        CSS is a cornerstone technology of the World Wide Web, alongside HTML
+        and JavaScript.
+      </p>
+
+      <h2>Who Knew CSS Had Such Power?</h2>
+      <p>
+        CSS allows different styles for different devices like screens, print,
+        and mobile phones. It helps separate content from design, making websites
+        easier to manage and update.
+      </p>
+
+      <!-- Not Me Section -->
+      <h3 class="not-me">Not Me!</h3>
+      <p>
+        My comfort level with CSS is improving as I continue practicing different
+        selectors and styling techniques. At first, it felt confusing, but now I
+        understand how CSS controls the appearance of web pages. From Chapter 3,
+        I learned about selectors such as descendant selectors, class selectors,
+        and grouping selectors. I also discovered how modern selectors like :is()
+        help simplify code and make styling more efficient.
+      </p>
+
+      <!-- Me Neither Section -->
+      <h3>Me Neither!</h3>
+      <p>
+        CSS is very powerful when used correctly. It allows developers to design
+        attractive and responsive web pages that work across different devices.
+      </p>
+    </article>
+  </body>
+</html>
